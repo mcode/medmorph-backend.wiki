@@ -153,9 +153,11 @@ ReportWorkflow.process(subscription)
 
 
 ## Extensibility
+The general approach to extensibility is to consider each IG is a class where the action codes define functions. The base MedMorph IG will define initial implementations of the various actions, then they can be extended or replaced by subclasses, ie the content IGs.
+
 Because the Backend Service App uses NodeJS, extensibility is fairly simple.
 One directory will contain the implementation of all action definitions, and all files will be `require`d at runtime, so new files that implement the expected interface can be dropped in without code changes elsewhere in the system being necessary. If we want to create a "built" or "packaged" version of the app, we can allow for designating an additional directory by configuration.
 
 Note 1: This does mean that new action definitions cannot reference new dependencies without updating the top-level package.json, unless they are bundled in directly. 
 
-Note 2: actions may require a reference to the FHIR server, to fetch additional data related to a patient, so a reference to the FHIR client will be provided as part of the context.
+Note 2: actions may require a reference to the FHIR server to fetch additional data related to a patient, or other tools like a CQL or FHIRPath evaluator, so a reference to these clients will be provided as part of the context.
