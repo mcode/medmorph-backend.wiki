@@ -1,5 +1,3 @@
-# Overview
-
 A list of all the endpoints on this server
 
 | Endpoint | Method | Info |
@@ -13,3 +11,4 @@ A list of all the endpoints on this server
 | `/servers/{id}` | `DELETE` | Deletes a server by id from the database. |
 | `/notif/{id}` | `POST` | Subscription notification endpoint for a specific PlanDefinition id. No body included. |
 | `/notif/{id}/{resource}/{resource id}` | `PUT` | Subscription notification endpoint for a specific PlanDefinition id with the trigger resource attached in the body. |
+| `/fhir/$process-message` | `POST` | Implementation of the FHIR [$process-message operation](https://www.hl7.org/fhir/messageheader-operation-process-message.html) used to receive asynchronous message responses. |
