@@ -6,7 +6,7 @@ This wiki page shows all the collections in the server and their schema. Collect
 
 ### Servers
 
-The servers collection stores all the known servers the backend client may connect to.
+The `servers` collection stores all the known servers the backend client may connect to.
 
 ```js
 {
@@ -17,3 +17,7 @@ The servers collection stores all the known servers the backend client may conne
 ```
 
 In the schema above KA stands for Knowledge Artifact Repository, EHR stands for Electronic Health Record, and PHA stands for Public Health Authority.
+
+### Reporting
+
+The `reporting` collection contains the working context object stored from the reporting workflow. To help ensure consistency, the schema is not duplicated here. See: https://github.com/mcode/medmorph-backend/wiki/Reporting-Workflow#data-model
