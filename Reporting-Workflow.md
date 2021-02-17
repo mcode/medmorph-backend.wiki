@@ -32,20 +32,26 @@ The basic idea of the reporting workflow is that each action can be translated i
 ## Data Model
 
  - Context:
-    - Patient: identifier for the patient whose data triggered the workflow
+    - patient: patient whose data triggered the workflow
     - records: list of records 
-    - Encounter: encounter where some data triggered the workflow
-    - PlanDef: *** do we want to keep a "pre-processed" version of the plandef?
+    - encounter: encounter where some data triggered the workflow
+    - planDefinition: the planDefinition which defines this workflow
     - client: set of clients to connect to
-      - source: FHIR client to make additional queries to EHR
-      - dest: FHIR client to send to PHA/TTP
-      - trust services
-      - database
+      - dest: endpoint at PHA/TTP to send report to
+      - db
     - reportingBundle: the entire bundle to be submitted
     - contentBundle: just the content section of the report bundle
-    - next: place to put arbitrary objects specifically for the next step?
-    - prev: where arbitrary objects from the previous set should go?
-    - flags: various boolean or enum flags about the status of the report. is it encrypted y/n, is it identifiable or de/pseudo/anonymized, etc
+    - flags: various boolean or enum flags about the status of the report.
+      - triggered: result of check-trigger-codes
+      - valid: result of validate-report
+      - submitted: result of submit-report
+      - deidentified: result of deidentify-report
+      - anonymized: result of anonymize-report
+      - pseudonymized: result of pseudonymize-report
+      - encrypted: result of encrypt-report
+      - completed: result of complete-report
+    - currentActionSequenceStep: the current step in action sequence
+    - actionSequence: a list of actions in the order they should be executed
     - cancelToken: indicates the job should be cancelled (from a process external to the job itself -- this tells the job to cease processing)
     - exitStatus: if set, terminates the job and marks it with the given status (for example, if a given patient doesn't meet reporting criteria, don't keep reporting)
 
