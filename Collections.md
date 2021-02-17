@@ -21,3 +21,7 @@ In the schema above KA stands for Knowledge Artifact Repository, EHR stands for 
 ### Reporting
 
 The `reporting` collection contains the working context object stored from the reporting workflow. To help ensure consistency, the schema is not duplicated here. See: https://github.com/mcode/medmorph-backend/wiki/Reporting-Workflow#data-model
+
+### Completed Reports
+
+The `completed reports` collection contains reporting bundles that have been submitted, which follows the following profile: https://build.fhir.org/ig/HL7/fhir-medmorph/StructureDefinition-us-ph-reporting-bundle.html
