@@ -14,4 +14,4 @@ A list of all the endpoints on this server
 | `/notif/{id}/{resource}/{resource id}` | `PUT` | YES* | Subscription notification endpoint for a specific PlanDefinition id with the trigger resource attached in the body. |
 | `/fhir/$process-message` | `POST` | YES | Implementation of the FHIR [$process-message operation](https://www.hl7.org/fhir/messageheader-operation-process-message.html) used to receive asynchronous message responses. |
 
-* Requires authorization token but does not implement SMART Backend Authorization protocol.
+*Requires authorization token but does not implement SMART Backend Authorization protocol.
