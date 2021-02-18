@@ -15,7 +15,7 @@ The `servers` collection stores all the known servers the backend client may con
    type: 'KA' | 'EHR' | 'PHA' // type of server the endpoint is
    clientId: String // the client id returned when the backend app registered with this server
    token: String | null // access token if one exists
-   tokenExp: number // the time the token expires (seconds from epoch)
+   tokenExp: number | null // the time the token expires (seconds from epoch)
 }
 ```
 
