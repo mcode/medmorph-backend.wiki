@@ -21,6 +21,8 @@ The `servers` collection stores all the known servers the backend client may con
 
 In the schema above KA stands for Knowledge Artifact Repository, EHR stands for Electronic Health Record, and PHA stands for Public Health Authority.
 
+If the value does not explicitly include `null` or `undefined` then it is required.
+
 ### Reporting
 
 The `reporting` collection contains the working context object stored from the reporting workflow. To help ensure consistency, the schema is not duplicated here. See: https://github.com/mcode/medmorph-backend/wiki/Reporting-Workflow#data-model
