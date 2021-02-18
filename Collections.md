@@ -49,4 +49,12 @@ This implementation requires an EHR and KA server loaded with data. Here is an e
     "type": "EHR",
     "clientId": "medmorph_backend"
 }
+
+// PHA Server Example
+{
+    "name": "MITRE PHA",
+    "endpoint": "https://pathways.mitre.org:8660/fhir",
+    "type": "PHA",
+    "clientId": "medmorph_backend"
+}
 ```
