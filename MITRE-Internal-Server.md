@@ -1,6 +1,6 @@
 # Overview
 
-An instance of the Backend App is running on `http://pathways.mitre.org:3000`.
+An instance of the Backend App is running on `http://pathways.mitre.org:3000` (or `https://pathways.mitre.org:8770`).
 
 Note: This server require an access token. The admin token is `admin`.
 
